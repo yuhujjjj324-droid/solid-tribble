@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Black Vault</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>BLACK VAULT</h1>
+  <p class="subtitle">اختبار ذكاء واختراق وهمي</p>
+
+  <form id="vaultForm">
+    <input type="text" id="name" placeholder="اسمك" required>
+    <input type="email" id="email" placeholder="إيميلك" required>
+
+    <div class="question">
+      <p>س1: أيهما أقرب للحقيقة؟</p>
+      <select id="q1">
+        <option>الظاهر</option>
+        <option>المخفي</option>
+      </select>
+    </div>
+
+    <div class="question">
+      <p>س2: هل تثق بالكود؟</p>
+      <select id="q2">
+        <option>نعم</option>
+        <option>أحيانًا</option>
+        <option>أبدًا</option>
+      </select>
+    </div>
+
+    <button type="submit">إرسال</button>
+  </form>
+
+  <div id="msg"></div>
+</div>
+
+<!-- الصندوق السري -->
+<div id="secretBox">▣</div>
+
+<!-- الكيبورد -->
+<div id="keyboard" class="hidden">
+  <p>أدخل اسمك</p>
+  <input type="text" id="secretInput">
+  <button onclick="checkSecret()">دخول</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

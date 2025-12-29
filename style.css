@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #050505, #0f2027);
+  font-family: Tahoma, sans-serif;
+  color: #00ffcc;
+}
+
+.container {
+  width: 400px;
+  margin: 80px auto;
+  padding: 30px;
+  background: #000000bb;
+  box-shadow: 0 0 40px #00ffcc33;
+  text-align: center;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  background: black;
+  border: 1px solid #00ffcc;
+  color: #00ffcc;
+}
+
+button {
+  padding: 10px 25px;
+  background: transparent;
+  color: #00ffcc;
+  border: 1px solid #00ffcc;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #00ffcc;
+  color: black;
+}
+
+/* الصندوق */
+#secretBox {
+  position: fixed;
+  left: 10px;
+  bottom: 10px;
+  width: 40px;
+  height: 40px;
+  background: #00ffcc;
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* الكيبورد */
+#keyboard {
+  position: fixed;
+  left: 60px;
+  bottom: 10px;
+  background: black;
+  border: 1px solid #00ffcc;
+  padding: 15px;
+}
+
+.hidden {
+  display: none;
+}
+
+#msg {
+  margin-top: 15px;
+  font-size: 14px;
+}
